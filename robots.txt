@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xjiaweng3.github.io/wangyebanruk/sitemap.xml
